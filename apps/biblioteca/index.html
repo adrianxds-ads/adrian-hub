@@ -41,6 +41,17 @@
   <small id="cambridgeImportStatus" role="status" aria-live="polite">Pendientes de vincular en este dispositivo.</small>
 </section>
 
+<section id="personalPodcasts" class="cambridge-import" hidden aria-labelledby="personalPodcastsTitle">
+  <strong id="personalPodcastsTitle">Mis podcasts</strong>
+  <p>Importa tus audios para escucharlos en este dispositivo.</p>
+  <label class="cambridge-import-label" for="personalPodcastFiles">Añadir audios</label>
+  <input id="personalPodcastFiles" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.opus,.aac,.flac,.webm" multiple>
+  <small id="personalPodcastStatus" role="status"></small>
+  <ul id="personalPodcastList"></ul>
+  <audio id="personalPodcastPlayer" controls preload="metadata" hidden style="width:100%" aria-label="Reproductor de podcasts personales"></audio>
+</section>
+<script src="./personal-podcasts.js" defer></script>
+
 <section class="tools" aria-label="Cercar i ordenar">
   <label class="searchbox"><span>CERCAR</span><input id="search" type="search" placeholder="Número, títol o tema…" autocomplete="off"></label>
   <button id="sortBtn" class="sort-btn" type="button" aria-label="Canviar l'ordre"><span>ORDRE</span><b id="sortLabel">1 → 233</b></button>

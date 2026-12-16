@@ -1,5 +1,5 @@
-const HUB_VERSION='30.5.32';
-const HUB_BUILD='hub-30.5.32-20261102';
+const HUB_VERSION='30.5.33';
+const HUB_BUILD='hub-30.5.33-20261216';
 const groupsEl=document.querySelector('#groups');
 let registry=[];
 let versionCatalog=null;

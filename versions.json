@@ -1,17 +1,25 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-02",
+  "generatedAt": "2026-12-16",
   "hub": {
     "id": "hub",
     "name": "Adrián Hub",
-    "version": "30.5.32",
-    "build": "hub-30.5.32-20261102",
-    "releasedAt": "2026-11-02",
+    "version": "30.5.33",
+    "build": "hub-30.5.33-20261216",
+    "releasedAt": "2026-12-16",
     "changes": [
-      "Sync 1.0.16: retirados los avisos flotantes de sincronización en los juegos; guardado y reintentos conservados.",
-      "Integridad y simulaciones verificadas. Comprobación física de Pixel y sincronización privada pendientes."
+      "Català Podcasts integra una biblioteca de audios importados localmente."
     ],
     "history": [
+      {
+        "version": "30.5.32",
+        "build": "hub-30.5.32-20261102",
+        "changes": [
+          "Sync 1.0.16: retirados los avisos flotantes de sincronización en los juegos; guardado y reintentos conservados.",
+          "Integridad y simulaciones verificadas. Comprobación física de Pixel y sincronización privada pendientes."
+        ],
+        "date": "2026-11-02"
+      },
       {
         "version": "30.5.31",
         "build": "hub-30.5.31-20261023",
@@ -1105,7 +1113,7 @@
       "files": [
         {
           "url": "app.js",
-          "sha256": "5c39f09a573b777bc06606b41ec376694e29bc09d1383cd78add70e6f44f74d5"
+          "sha256": "28589db897ab60a2f38858a45a825d452c603924058b8f09a753937876e1cb98"
         },
         {
           "url": "version-verifier.js",
@@ -1113,7 +1121,7 @@
         },
         {
           "url": "index.html",
-          "sha256": "a3a8f9c7a067704a1e72c9ea78f7bb1512483f1a66dcab0df63cb2bbc48449da"
+          "sha256": "41689c8e4f42d016e3c3cecee26d6d33de554b4c1cc6bb606051ea514a64a8d4"
         },
         {
           "url": "styles.css",
@@ -1121,15 +1129,15 @@
         },
         {
           "url": "service-worker.js",
-          "sha256": "c76f53dd67e26c9daee4f6854b9a832f71f6132b5453820a7bc1358909f351fa"
+          "sha256": "813764e2733ddd2fb629c4daefe2ba1cdc3c48e797e26556bb1b3259290b2eb8"
         },
         {
           "url": "build-assets.js",
-          "sha256": "0d2782ed1b477b4b3523b37498e578afd4b59b0d9efc66b34e43bba560a2e62d"
+          "sha256": "93ea5231fbbb8ac2fb1b6885aa133a75f30b42a51b00b420406392c620ee6d58"
         }
       ]
     },
-    "cacheBuild": "9176dfe365bf4788",
+    "cacheBuild": "232f5513d6243df2",
     "status": "published"
   },
   "apps": [
@@ -2777,18 +2785,18 @@
     {
       "id": "biblioteca",
       "name": "Català Podcasts",
-      "version": "0.5.9",
-      "build": "sha256-29572bcdf492",
-      "releasedAt": "2026-10-21",
+      "version": "0.5.10",
+      "build": "sha256-a1fff1d97c76",
+      "releasedAt": "2026-12-16",
       "kind": "bundled",
       "changes": [
-        "Català Podcasts conserva su catálogo de 233 episodios y sus claves de progreso, compartiendo motor con Cambridge B2."
+        "Mis podcasts: importación privada y reanudación local."
       ],
       "verify": {
         "files": [
           {
             "url": "./apps/biblioteca/index.html",
-            "sha256": "389b1f62c79d603e5270a88f656762e29e6321cb0db10b7a80c3ed16e29d8c45"
+            "sha256": "6b2fee9f6812a351095c74f81d75a2ccea7c1cd75d3e0eaec0f18ff6e859e0fd"
           },
           {
             "url": "./apps/biblioteca/app.js",
@@ -2801,6 +2809,14 @@
         ]
       },
       "history": [
+        {
+          "version": "0.5.9",
+          "build": "sha256-29572bcdf492",
+          "changes": [
+            "Català Podcasts conserva su catálogo de 233 episodios y sus claves de progreso, compartiendo motor con Cambridge B2."
+          ],
+          "date": "2026-10-21"
+        },
         {
           "version": "0.5.8",
           "build": "sha256-4594fde8495e",
@@ -2912,19 +2928,18 @@
     {
       "id": "biblioteca-english",
       "name": "Podcasts Inglés",
-      "version": "0.1.5",
-      "build": "sha256-29572bcdf492",
-      "releasedAt": "2026-10-22",
+      "version": "0.1.6",
+      "build": "sha256-a1fff1d97c76",
+      "releasedAt": "2026-12-16",
       "kind": "bundled",
       "changes": [
-        "Séptimo examen Cambridge B2 completo con voz Fola, 20:36; partes 1–4 y 20 WAV con transcripciones verificadas.",
-        "Siete audiolibros; importación ZIP incremental privada, sin duplicados y sin cambios en Català Podcasts."
+        "Actualización del módulo compartido con Català Podcasts."
       ],
       "verify": {
         "files": [
           {
             "url": "./apps/biblioteca/index.html",
-            "sha256": "389b1f62c79d603e5270a88f656762e29e6321cb0db10b7a80c3ed16e29d8c45"
+            "sha256": "6b2fee9f6812a351095c74f81d75a2ccea7c1cd75d3e0eaec0f18ff6e859e0fd"
           },
           {
             "url": "./apps/biblioteca/app.js",
@@ -2936,7 +2951,17 @@
           }
         ]
       },
-      "history": []
+      "history": [
+        {
+          "version": "0.1.5",
+          "build": "sha256-29572bcdf492",
+          "changes": [
+            "Séptimo examen Cambridge B2 completo con voz Fola, 20:36; partes 1–4 y 20 WAV con transcripciones verificadas.",
+            "Siete audiolibros; importación ZIP incremental privada, sin duplicados y sin cambios en Català Podcasts."
+          ],
+          "date": "2026-10-22"
+        }
+      ]
     },
     {
       "id": "hoti0108",

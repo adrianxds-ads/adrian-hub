@@ -1,6 +1,6 @@
 {
   "version": 29,
-  "hubVersion": "30.5.31",
+  "hubVersion": "30.5.33",
   "apps": [
     {
       "id": "cucu-finder",
@@ -139,7 +139,7 @@
     {
       "id": "biblioteca",
       "name": "Català Podcasts",
-      "subtitle": "Easy Catalan · Escucha y tareas",
+      "subtitle": "Easy Catalan y tus podcasts",
       "group": "Estudio",
       "kind": "hub-module",
       "url": "./apps/biblioteca/",
